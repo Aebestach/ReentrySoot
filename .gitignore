@@ -1,0 +1,64 @@
+## Visual Studio / build
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+mono_crash.*
+[Dd]ebug/
+[Rr]elease/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+.vs/
+*.pdb
+*.cache
+*.binlog
+
+# VS leftover; do NOT ignore Unity Assets *.meta (those must be committed).
+*.meta
+!Source/Unity/**/*.meta
+
+# NuGet (keep Source/Unity Packages trackable)
+*.nupkg
+*.snupkg
+packages/
+!Source/Unity/**/Packages/
+!Source/Unity/**/Packages/**
+*.nuget.props
+*.nuget.targets
+
+# Local MSBuild path override
+*.props.user
+!*.props.user.example
+
+# AssetBundle side-products (keep ReentrySoot.bundle for releases)
+GameData/ReentrySoot/Shaders/*.manifest
+GameData/ReentrySoot/Shaders/Shaders
+
+# Unity editor cruft (keep Source/Unity/**/Assets source)
+Source/Unity/**/Library/
+Source/Unity/**/Temp/
+Source/Unity/**/Obj/
+Source/Unity/**/Logs/
+Source/Unity/**/UserSettings/
+Source/Unity/**/MemoryCaptures/
+Source/Unity/**/Build/
+Source/Unity/**/*.csproj
+Source/Unity/**/*.sln
+Source/Unity/**/*.suo
+Source/Unity/**/*.user
+Source/Unity/**/*.userprefs
+Source/Unity/**/*.pidb
+Source/Unity/**/*.booproj
+Source/Unity/**/*.svd
+Source/Unity/**/*.pdb
+Source/Unity/**/*.mdb
+Source/Unity/**/*.opendb
+Source/Unity/**/*.VC.db
+Source/Unity/**/.vs/
+Source/Unity/**/sysinfo.txt
+Source/Unity/**/*.apk
+Source/Unity/**/*.unitypackage

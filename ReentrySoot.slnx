@@ -1,0 +1,6 @@
+<Solution>
+  <Configurations>
+    <BuildType Name="Release" />
+  </Configurations>
+  <Project Path="Source/ReentrySoot.csproj" Id="c4e8a1b2-7f39-4d6e-9a15-2b8c0d5e7f41" />
+</Solution>
